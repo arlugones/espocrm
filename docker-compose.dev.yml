@@ -12,7 +12,7 @@ name: espocrm
 
 services:
   espocrm:
-    image: espocrm/espocrm:10.0.11
+    image: espocrm/espocrm:10.1.5
     container_name: espocrm-app
     restart: always
     environment:
