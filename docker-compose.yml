@@ -24,7 +24,7 @@
 # and disables upgrades.
 name: espocrm-prod
 
-x-espocrm-image: &espocrm-image espocrm/espocrm:10.0.11
+x-espocrm-image: &espocrm-image espocrm/espocrm:10.0.12
 
 x-espocrm-volumes: &espocrm-volumes
   - espocrm-data:/var/www/html/data
