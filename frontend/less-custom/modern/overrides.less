@@ -78,32 +78,35 @@ table.table > thead th {
     box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
 }
 
-// Side navbar tabs.
+// Side navbar tabs. Desktop only, like the stock rules they extend: below
+// @screen-sm-min the side navbar becomes the collapsible mobile menu.
 
-body[data-navbar="side"] #navbar,
-body[data-navbar="side"].minimized.side-menu-opened #navbar {
-    ul.tabs {
-        margin-top: var(--8px);
-        padding-left: var(--8px);
-        padding-right: var(--8px);
+@media screen and (min-width: @screen-sm-min) {
+    body[data-navbar="side"] #navbar,
+    body[data-navbar="side"].minimized.side-menu-opened #navbar {
+        ul.tabs {
+            margin-top: var(--8px);
+            padding-left: var(--8px);
+            padding-right: var(--8px);
 
-        li {
-            margin-bottom: var(--2px);
-        }
+            li {
+                margin-bottom: var(--2px);
+            }
 
-        li > a {
-            border-radius: var(--border-radius);
-            transition: background-color 0.15s ease, color 0.15s ease;
-        }
+            li > a {
+                border-radius: var(--border-radius);
+                transition: background-color 0.15s ease, color 0.15s ease;
+            }
 
-        li.tab.active > a {
-            background-color: var(--navbar-inverse-link-active-bg);
-            color: var(--brand-primary);
-            font-weight: 600;
-
-            .short-label,
-            .more-icon {
+            li.tab.active > a {
+                background-color: var(--navbar-inverse-link-active-bg);
                 color: var(--brand-primary);
+                font-weight: 600;
+
+                .short-label,
+                .more-icon {
+                    color: var(--brand-primary);
+                }
             }
         }
     }
